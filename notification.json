@@ -24,7 +24,7 @@
   "popup": {
     "on": true,
     "force": true,
-    "showTimes": 2,
+    "showTimes": 3,
     "title": "Srila Prabhupada's Original Songs",
     "message": "Experience 150+ original songs sung by Srila Prabhupada. Open the side panel via the Profile icon and tap Music to listen",
     "button": "OK"
