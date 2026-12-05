@@ -36,7 +36,7 @@ on:
       ref:
         description: "Branch, tag or commit of rushhour8/AsItIs to build"
         required: true
-        default: claude/as-it-is-android-planning-8rqqkp
+        default: ccr-2d817098-0vdldh
       tests:
         description: "Run the tests first (about 40 minutes)"
         type: boolean
