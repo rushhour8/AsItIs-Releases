@@ -1,7 +1,7 @@
 {
   "format": 1,
   "about": "As It Is: the library the library APK downloads (sealed: compressed, then AES-256-GCM encrypted). Files are never changed once published; a changed book is a new file.",
-  "totalSize": 78245576,
+  "totalSize": 78117324,
   "files": [
     {"name": "bg.db", "file": "bg.d8c832cf4599d6dc.sealed", "size": 926652, "sha256": "d8c832cf4599d6dcf43c77e851a1ce05eeaef64f46c9e2967bdf377df8f275f3", "contentSha256": "d7b41c217d00e23d7ec94f41bdbe4fa9f96de782903ce965732940360833536e", "installedSize": 3379200},
     {"name": "krsna.db", "file": "krsna.3aadd6dcd378d4de.sealed", "size": 970524, "sha256": "3aadd6dcd378d4ded26067500ae82c31d4d4a0b6aa99f3d04835a3934c0a84b6", "contentSha256": "411e24204f77ff82a4ad4aae13e4cb1c86b659262e05cad69f27fed97fb5ab58", "installedSize": 3104768},
@@ -16,9 +16,9 @@
     {"name": "sb8.db", "file": "sb8.1bdad48c2b69f413.sealed", "size": 822352, "sha256": "1bdad48c2b69f41378f11a32f8b4f2862826cfbdf4158bba236990693c399456", "contentSha256": "fdf207dc62cc8e994adc1135d5c394ca81ff12e691a40f7f82fd68ac07006c83", "installedSize": 2846720},
     {"name": "sb9.db", "file": "sb9.657c63cfc2f5841c.sealed", "size": 737844, "sha256": "657c63cfc2f5841c83d49b1e0cc80496e4b374096ee9d43c0a8a9df52289f53e", "contentSha256": "e40dfde896b59a120a966370a27880fa11f1b72531f7935520dddb28a22e81f6", "installedSize": 2576384},
     {"name": "sb10.db", "file": "sb10.64e8da4953398d11.sealed", "size": 812624, "sha256": "64e8da4953398d114b6f81bdd59f5c58520223e7e0049da047b7e7c49469446c", "contentSha256": "2b0d7865f65a18389860a0af5e0c2f52937760b14a856237fa11f1751b8f92b9", "installedSize": 2768896},
-    {"name": "cc1.db", "file": "cc1.d349da9c3de9f994.sealed", "size": 1594320, "sha256": "d349da9c3de9f99448abb92c9b0c9580a4a0f9f9c855c85d911ba898462afa04", "contentSha256": "97c3c1ff495da8acc07bf79b46add844639c3ffa3a3749d59dfa2205e1438771", "installedSize": 5836800},
-    {"name": "cc2.db", "file": "cc2.50d1edfbb58475bc.sealed", "size": 2985616, "sha256": "50d1edfbb58475bc405f889fdc4ee929678e8975aaeb824a8325c10feed40ee7", "contentSha256": "9d0bcb2aabeb535114a2e0d4bffe321949cfebde534d8cddbbffeca4cf40c8c8", "installedSize": 11571200},
-    {"name": "cc3.db", "file": "cc3.6ddf416930455df0.sealed", "size": 1344068, "sha256": "6ddf416930455df0ce6673a326edac0b09f0cee2184c56d0cd36fa19d703d06e", "contentSha256": "485b3b37a9140bdafce81390b5336629390a15746b06a7f9696cf8ce02c9287b", "installedSize": 5165056},
+    {"name": "cc1.db", "file": "cc1.7d289b81200140e4.sealed", "size": 1568232, "sha256": "7d289b81200140e41dcbad7e8ecd5900c57d79ffa9d8f185ca1d781d49299c5e", "contentSha256": "0e75bc8e91386a7e3d2a2b3e0ab5c5220c85d0cdc680c0fcab2d1cfefb445afa", "installedSize": 5808128},
+    {"name": "cc2.db", "file": "cc2.ea3b73c79b327ab4.sealed", "size": 2907968, "sha256": "ea3b73c79b327ab4e8e95f5d9cdd66a6e5af7f8cd83ff1d589ac31383e1ecfed", "contentSha256": "9ef670830acc09c49233f40945e1ab74dc8900f06d327d39a7451795ea013862", "installedSize": 11386880},
+    {"name": "cc3.db", "file": "cc3.6aa1fb7b63e0cbb1.sealed", "size": 1319552, "sha256": "6aa1fb7b63e0cbb1bdcdc5db54ac5e701aa727ddbdd07e26f92fc55f8c49d8de", "contentSha256": "74025eb15ba7cb4766d17d8afd1b61bae6898bf90c6de65dd7e42c71c82e06ba", "installedSize": 5099520},
     {"name": "iso.db", "file": "iso.78caadb54218bf91.sealed", "size": 116156, "sha256": "78caadb54218bf91cc34bd6512189e8843e8ad7dac28a786f54626430b64c567", "contentSha256": "2cfbcabc698a7ee865ab6f4e787486ebf14349c46932d38f5f08def6e2df3b2b", "installedSize": 430080},
     {"name": "noi.db", "file": "noi.bb9288e7b23c2d48.sealed", "size": 98732, "sha256": "bb9288e7b23c2d4848e97d884c5b4104e9917eb20cad3ef229ef49c2e7bbf3c2", "contentSha256": "68364516e3e74730d0da4a8b296362cb31f31a9226ed76fde8672c1d3fa532a1", "installedSize": 356352},
     {"name": "easy.db", "file": "easy.c0b0059c5259483a.sealed", "size": 86156, "sha256": "c0b0059c5259483a6a6d8a6bef27aa42ce93044a6e8f8845b8c80795ef18f0f2", "contentSha256": "4bc14d2bedbf308dc7fa2e04d040224be7a5f431c0290807935c4a834fb30540", "installedSize": 307200},
