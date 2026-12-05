@@ -14,7 +14,7 @@ on:
       ref:
         description: "Branch, tag or commit of rushhour8/AsItIs whose app/talks/media-additions.json to use"
         required: true
-        default: ccr-2d817098-0vdldh
+        default: main
       list:
         description: "The list in rushhour8/AsItIs: app/talks/media-additions.json (talks) or app/music/media-additions.json (music)"
         required: true
