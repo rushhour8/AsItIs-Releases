@@ -13,6 +13,8 @@ downloads them on its first start (`AsItIs-v1.0-library-release.apk`, under 60 M
   finding the files they list.
 - Do not rename, edit or delete these files: an installed app that lists a missing file cannot
   finish its download.
+- Kept here (owner, 9 Dec 2026): the files the published app (`asitis.apk`, v2.0) lists, and the
+  newest files (`library.json`). The versions in between, which no published app lists, were removed.
 
 The files are made by the AsItIs build (GitHub Actions, "Build and check the library APK and its
 library") and published here from its `AsItIs-library` artifact.
