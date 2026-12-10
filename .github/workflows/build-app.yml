@@ -46,7 +46,7 @@ on:
         type: boolean
         default: false
       remove_old_library_files:
-        description: "Also remove library/'s files this build no longer lists (only once no published app needs them)"
+        description: "Also remove library/'s files this build no longer lists (never those a published app's APK names)"
         type: boolean
         default: false
       release_tag:
@@ -297,8 +297,10 @@ jobs:
 
       # The new files are added; the earlier ones are kept, since an app already published downloads
       # the very files its own list names (1.0 does: owner's request, 25 Nov 2026), and removed only
-      # when asked (remove_old_library_files). Then Sync to Cloudflare makes library.asitis.cc the same
-      # as library/ (copies what differs, removes what library/ has not).
+      # when asked (remove_old_library_files), and even then never a file that a published app (an APK
+      # of a published release) names in its own list (assets/sealed.idx): a phone that cannot read
+      # library.json downloads those (owner, 10 Dec 2026). Then Sync to Cloudflare makes
+      # library.asitis.cc the same as library/ (copies what differs, removes what library/ has not).
       - name: Publish the library in library/
         if: inputs.publish_library && (steps.library.outputs.missing != '0' || steps.library.outputs.changed == 'true' || (inputs.remove_old_library_files && steps.library.outputs.stale != '0'))
         working-directory: releases
@@ -311,9 +313,29 @@ jobs:
           cp "$GITHUB_WORKSPACE"/library-new/library/* library/
           LIB="$GITHUB_WORKSPACE/src/app/build/asitis/library/release"
           if [ "$REMOVE_OLD" = "true" ]; then
+            # the files the published apps name (every APK of a published release); one not read: nothing removed
+            KEEP="$RUNNER_TEMP/published-apps-files.txt"; : > "$KEEP"
+            urls=$(gh api "repos/$GITHUB_REPOSITORY/releases?per_page=100" --jq '.[] | select(.draft | not) | .assets[] | select(.name | endswith(".apk")) | .url')
+            [ -n "$urls" ] || { echo "::error::No published APK found: nothing removed"; exit 1; }
+            for u in $urls; do
+              A="$RUNNER_TEMP/published.apk"
+              gh api -H "Accept: application/octet-stream" "$u" > "$A"
+              entries=$(unzip -Z1 "$A") || { echo "::error::A published APK could not be opened ($u): nothing removed"; exit 1; }
+              if grep -qx 'assets/sealed.idx' <<< "$entries"; then
+                names=$(unzip -p "$A" assets/sealed.idx | grep -o 'library:[A-Za-z0-9_.-]*\.sealed' | sed 's/^library://' || true)
+                [ -n "$names" ] || { echo "::error::A published APK's list names no library file ($u): nothing removed"; exit 1; }
+                printf '%s\n' "$names" >> "$KEEP"
+              fi
+              rm -f "$A"
+            done
+            sort -u -o "$KEEP" "$KEEP"
+            echo "The published apps name $(wc -l < "$KEEP") library files: those are kept" | tee -a "$GITHUB_STEP_SUMMARY"
             for f in library/*.sealed; do
               [ -e "$f" ] || continue
-              [ -f "$LIB/$(basename "$f")" ] || { git rm -q "$f"; echo "removed: $(basename "$f")"; }
+              n=$(basename "$f")
+              if [ -f "$LIB/$n" ]; then :
+              elif grep -qxF "$n" "$KEEP"; then echo "kept for a published app: $n"
+              else git rm -q "$f"; echo "removed: $n"; fi
             done
           else
             for f in library/*.sealed; do
@@ -326,6 +348,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add library
+          if git diff --cached --quiet; then echo "library/ is already as built: nothing to publish" | tee -a "$GITHUB_STEP_SUMMARY"; exit 0; fi
           git commit -q -m "library: files from the build of AsItIs ${SRC_SHA:0:12}"
           # (the owner may have edited the JSON files on main while this built: theirs kept, ours on top)
           for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; [ "$i" = 3 ] && exit 1; sleep $((i * 5)); done

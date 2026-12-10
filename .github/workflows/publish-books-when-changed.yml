@@ -5,8 +5,8 @@
 # app's branch in rushhour8/AsItIs (the repository variable APP_BRANCH, else main):
 # if a book's or archive's database (assets/**/*.db) changed since the build library/ was last made
 # from (named in library/'s last commit, "library: files from the build of AsItIs <commit>"), it
-# starts Build the app for that commit with the library published (the earlier files removed), no
-# release and no tests: the books are sealed, put in library/ and copied to Cloudflare; phones are
+# starts Build the app for that commit with the library published (the earlier files removed, except
+# those a published app names in its own list: owner, 10 Dec 2026), no release and no tests: the books are sealed, put in library/ and copied to Cloudflare; phones are
 # offered the changed books (Books update). Nothing changed: it does nothing.
 name: Publish books when changed
 
@@ -64,6 +64,6 @@ jobs:
             -f ref="$head" -f tests=false -f publish_library=true -f remove_old_library_files=true -f release_tag= -f publish_release=false
           {
             echo "### Books changed: publishing";
-            echo "Build the app started for $head (library published, earlier files removed, no release).";
+            echo "Build the app started for $head (library published, earlier files removed except a published app's, no release).";
             echo; echo '```'; echo "$changed"; echo '```';
           } >> "$GITHUB_STEP_SUMMARY"
