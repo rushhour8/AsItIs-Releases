@@ -22,7 +22,7 @@
 {
   # 1) POPUP: a message with one button (OK) that closes it.
   "popup": {
-    "on": true,
+    "on": false,
     "force": true,
     "showTimes": 3,
     "title": "Srila Prabhupada's Original Songs",
