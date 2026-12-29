@@ -14,26 +14,38 @@
   "packageName": "cc.asitis.app",
 
   # The newest version: its number and its name.
-  "versionCode": 2,
-  "versionName": "2.0",
+  "versionCode": 3,
+  "versionName": "3.0",
 
   # What is new: shown in the update popup. Write \n for a new line.
-  "notes": "What's new in 2.0:\n• Music: Śrīla Prabhupāda singing, with playlists, downloads and a sleep timer\n• A mini player and a Downloads section for lectures and songs\n• Finished talks ticked; Gītā, Bhāgavatam and Caitanya-caritāmṛta lectures by chapter and verse\n• Search inside a book or on the page, by talk code, and highlights without diacritics\n• Continue reading keeps your place; smoother reading and e-book mode",
+  "notes": "What's new in 3.0:\n• Every footnote just as printed: tap the mark to read it\n• Tap a verse reference to read that verse at once; search by reference too (SB 1.2.6)\n• The books checked again against the first-edition prints\n• Three looks (Default, Simplistic, Rounded) and a new e-book mode\n• Glimpses from Śrīla Prabhupāda's Life: this day in his life\n\nAfter the update, sign in once with Google or your email.",
 
   # true  = the update MUST be installed (no "Later"; the popup cannot be closed).
-  # false = the reader may put it off.
-  "mandatory": false,
+  # false = the reader may put it off (the popup comes again at the next start).
+  "mandatory": true,
+
+  # The same switch under the names older apps read (1.0 and 1.1): keep it as "mandatory" is.
+  "forceUpdate": true,
+  "isForceUpdate": true,
 
   # Where the new APK is downloaded from: the primary link first;
   # if it does not give the app (blocked, missing, an error), the secondary link.
   # Both must start with https://
   "primaryLink": "https://app.asitis.cc/apk/asitis.apk",
-  "secondaryLink": "https://github.com/rushhour8/AsItIs-Releases/releases/download/v2.0/asitis.apk",
+  "secondaryLink": "https://github.com/rushhour8/AsItIs-Releases/releases/download/v3.0/asitis.apk",
 
   # (Recommended) the APK's SHA-256: every download is checked against it, so a
   # wrong or changed file is never installed. Leave "" to skip the check.
-  "sha256": "0a1e196feb2cc5a94a0b71c4946448ff5b0787c9ad60fa33a7b39aa9cc9291e1",
+  "sha256": "ef3615cd9bdd356e28ff0d8dd69465b46dafda1ee1a17c2143b406bf65913c73",
 
   # (Optional) the APK's size in bytes, for the progress bar.
-  "sizeBytes": 51867611
+  "sizeBytes": 55845729,
+
+  # The same, under the names the first app (1.0) read: keep them equal to the above.
+  "latestVersionCode": 3,
+  "latestVersionName": "3.0",
+  "apkUrl": "https://github.com/rushhour8/AsItIs-Releases/releases/download/v3.0/asitis.apk",
+  "apkSha256": "ef3615cd9bdd356e28ff0d8dd69465b46dafda1ee1a17c2143b406bf65913c73",
+  "apkSizeBytes": 55845729,
+  "releaseNotes": "What's new in 3.0:\n• Every footnote just as printed: tap the mark to read it\n• Tap a verse reference to read that verse at once; search by reference too (SB 1.2.6)\n• The books checked again against the first-edition prints\n• Three looks (Default, Simplistic, Rounded) and a new e-book mode\n• Glimpses from Śrīla Prabhupāda's Life: this day in his life\n\nAfter the update, sign in once with Google or your email."
 }
