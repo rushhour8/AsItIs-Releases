@@ -18,7 +18,7 @@
   "versionName": "3.0",
 
   # What is new: shown in the update popup. Write \n for a new line.
-  "notes": "What's new in 3.0:\n• Every footnote just as printed: tap the mark to read it\n• Tap a verse reference to read that verse at once; search by reference too (SB 1.2.6)\n• The books checked again against the first-edition prints\n• Three looks (Default, Simplistic, Rounded) and a new e-book mode\n• Glimpses from Śrīla Prabhupāda's Life: this day in his life\n\nAfter the update, sign in once with Google or your email.",
+  "notes": "Footnotes as printed, tap or search verse references, books rechecked, three looks, e-book mode and Glimpses from Śrīla Prabhupāda's Life. Sign in once after updating.",
 
   # true  = the update MUST be installed (no "Later"; the popup cannot be closed).
   # false = the reader may put it off (the popup comes again at the next start).
@@ -47,5 +47,5 @@
   "apkUrl": "https://github.com/rushhour8/AsItIs-Releases/releases/download/v3.0/asitis.apk",
   "apkSha256": "ef3615cd9bdd356e28ff0d8dd69465b46dafda1ee1a17c2143b406bf65913c73",
   "apkSizeBytes": 55845729,
-  "releaseNotes": "What's new in 3.0:\n• Every footnote just as printed: tap the mark to read it\n• Tap a verse reference to read that verse at once; search by reference too (SB 1.2.6)\n• The books checked again against the first-edition prints\n• Three looks (Default, Simplistic, Rounded) and a new e-book mode\n• Glimpses from Śrīla Prabhupāda's Life: this day in his life\n\nAfter the update, sign in once with Google or your email."
+  "releaseNotes": "Footnotes as printed, tap or search verse references, books rechecked, three looks, e-book mode and Glimpses from Śrīla Prabhupāda's Life. Sign in once after updating."
 }
