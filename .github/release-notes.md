@@ -62,4 +62,4 @@
 2. Open it and allow the install. It installs over earlier versions of As It Is and keeps your highlights, notes and places.
 3. On its first start, sign in with Google or your email; the app then downloads the library once (about **{{LIBRARY_MB}} MB**, Wi-Fi recommended). After that it works **without internet**. Recordings and songs stream unless downloaded.
 
-<sub>Needs Android 6.0 or newer. If an older As It Is is installed and this one does not install over it, uninstall the old one first.</sub>
+<sub>Needs Android 7.0 or newer. If an older As It Is is installed and this one does not install over it, uninstall the old one first.</sub>
