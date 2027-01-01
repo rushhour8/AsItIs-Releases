@@ -36,16 +36,16 @@
 
   # (Recommended) the APK's SHA-256: every download is checked against it, so a
   # wrong or changed file is never installed. Leave "" to skip the check.
-  "sha256": "ef3615cd9bdd356e28ff0d8dd69465b46dafda1ee1a17c2143b406bf65913c73",
+  "sha256": "17573b4e1e2a360f068c2409580f433ceb83e62b4d90963f91c67b36f496c7d1",
 
   # (Optional) the APK's size in bytes, for the progress bar.
-  "sizeBytes": 55845729,
+  "sizeBytes": 55911054,
 
   # The same, under the names the first app (1.0) read: keep them equal to the above.
   "latestVersionCode": 3,
   "latestVersionName": "3.0",
   "apkUrl": "https://github.com/rushhour8/AsItIs-Releases/releases/download/v3.0/asitis.apk",
-  "apkSha256": "ef3615cd9bdd356e28ff0d8dd69465b46dafda1ee1a17c2143b406bf65913c73",
-  "apkSizeBytes": 55845729,
+  "apkSha256": "17573b4e1e2a360f068c2409580f433ceb83e62b4d90963f91c67b36f496c7d1",
+  "apkSizeBytes": 55911054,
   "releaseNotes": "Footnotes as printed, tap or search verse references, books rechecked, three looks, e-book mode and Glimpses from Śrīla Prabhupāda's Life. Sign in once after updating."
 }
